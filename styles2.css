@@ -1,0 +1,69 @@
+
+body {
+    font-size: 24px;
+}
+
+/* Цвета текста */
+.green {
+    color: green;
+}
+
+.red {
+    color: red;
+}
+
+/* Начертание текста */
+.italic {
+    font-style: italic;
+}
+
+.bold {
+    font-weight: bold;
+}
+
+/* Цвета элементов списка */
+li.purple {
+    color: purple;
+}
+
+li.blue {
+    color: blue;
+}
+
+li.magenta {
+    color: magenta;
+}
+
+li.green {
+    color: green;
+}
+
+/* Размеры слов */
+
+span.xxsmall {
+    font-size: 10px;
+}
+
+span.xsmall {
+    font-size: 20px;
+}
+
+span.small {
+    font-size: 30px;
+}
+
+span.medium {
+    font-size: 40px;
+}
+
+span.large {
+    font-size: 50px;
+}
+
+span.xlarge {
+    font-size: 60px;
+}
+
+span.xxlarge {
+    font-size: 70px;
+}

@@ -1,0 +1,47 @@
+
+/* Цвета текста */
+.red {
+    color: red;
+}
+
+.green {
+    color: green;
+}
+.blue {
+    color: blue;
+}
+
+/* Цвета элементов списка */
+
+li.green {
+    color: green;
+}
+
+li.red {
+    color: red;
+}
+
+li.blue {
+    color: blue;
+}
+
+ul li.green {
+    color: green;
+}
+
+ul ol li.red {
+    color: red;
+}
+
+ul ol li.blue {
+    color: blue;
+}
+
+/* Начертание текста */
+.italic {
+    font-style: italic;
+}
+
+.bold {
+    font-weight: bold;
+}
